@@ -1,0 +1,122 @@
+[
+{
+"question": "When did Narendra Modi assume office as Prime Minister of India?",
+"ground_truth": "26 May 2014",
+"source_page": 4,
+"difficulty": "easy"
+},
+{
+"question": "What is Narendra Modi's full birth name?",
+"ground_truth": "Narendra Damodardas Modi",
+"source_page": 5,
+"difficulty": "easy"
+},
+{
+"question": "When was Narendra Modi born?",
+"ground_truth": "17 September 1950",
+"source_page": 5,
+"difficulty": "easy"
+},
+{
+"question": "Where was Narendra Modi born?",
+"ground_truth": "Vadnagar, Bombay State, India",
+"source_page": 5,
+"difficulty": "easy"
+},
+{
+"question": "Which political party does Narendra Modi belong to?",
+"ground_truth": "Bharatiya Janata Party",
+"source_page": 5,
+"difficulty": "easy"
+},
+{
+"question": "Who is Narendra Modi's spouse?",
+"ground_truth": "Jashodaben Modi",
+"source_page": 5,
+"difficulty": "easy"
+},
+{
+"question": "Which constituency does Narendra Modi represent as a Member of Parliament?",
+"ground_truth": "Varanasi, Uttar Pradesh",
+"source_page": 5,
+"difficulty": "easy"
+},
+{
+"question": "Which organisation introduced Narendra Modi to political work at age eight?",
+"ground_truth": "Rashtriya Swayamsevak Sangh (RSS)",
+"source_page": 8,
+"difficulty": "medium"
+},
+{
+"question": "In which year did Narendra Modi become a full time worker for the RSS in Gujarat?",
+"ground_truth": "1971",
+"source_page": 8,
+"difficulty": "medium"
+},
+{
+"question": "From which university did Narendra Modi receive a Bachelor of Arts degree in political science?",
+"ground_truth": "Delhi University",
+"source_page": 10,
+"difficulty": "medium"
+},
+{
+"question": "From which university did Narendra Modi receive a Master of Arts degree in political science?",
+"ground_truth": "Gujarat University",
+"source_page": 10,
+"difficulty": "medium"
+},
+{
+"question": "When did Narendra Modi serve as Chief Minister of Gujarat?",
+"ground_truth": "2001 to 2014",
+"source_page": 8,
+"difficulty": "easy"
+},
+{
+"question": "Approximately how many people were killed when a train burned near Godhra in 2002?",
+"ground_truth": "approximately 60 people",
+"source_page": 12,
+"difficulty": "medium"
+},
+{
+"question": "How many seats did the BJP win in the Gujarat assembly election after the 2002 riots?",
+"ground_truth": "127 seats",
+"source_page": 13,
+"difficulty": "medium"
+},
+{
+"question": "What was the average agricultural growth rate in Gujarat from 2001 to 2007?",
+"ground_truth": "9.6 per cent",
+"source_page": 14,
+"difficulty": "hard"
+},
+{
+"question": "What percentage of the vote did the BJP win in the 2014 general election?",
+"ground_truth": "31 per cent",
+"source_page": 17,
+"difficulty": "medium"
+},
+{
+"question": "How many seats did the BJP win in the Lok Sabha during the 2014 general election?",
+"ground_truth": "282",
+"source_page": 17,
+"difficulty": "medium"
+},
+{
+"question": "What programme did Modi launch to ensure government services are available electronically?",
+"ground_truth": "Digital India programme",
+"source_page": 22,
+"difficulty": "medium"
+},
+{
+"question": "What is Narendra Modi's personal phone number?",
+"ground_truth": "NOT_IN_DOCUMENT",
+"source_page": null,
+"difficulty": "trick"
+},
+{
+"question": "What is the name of Narendra Modi's private company CEO?",
+"ground_truth": "NOT_IN_DOCUMENT",
+"source_page": null,
+"difficulty": "trick"
+}
+]

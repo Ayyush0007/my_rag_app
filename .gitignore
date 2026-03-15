@@ -1,0 +1,14 @@
+.env
+venv/
+venv-grok/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+faiss_db/
+chunks.json
+metrics_log.json
+evaluation_results.txt
+model_comparison_results.json
+pdfs/*.pdf
+!pdfs/sample.pdf
