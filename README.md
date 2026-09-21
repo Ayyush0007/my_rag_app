@@ -11,13 +11,13 @@ The system is optimized for technical and historical documentation, providing ci
 
 ## Core Features
 
-### 🔍 Hybrid Semantic Retrieval
+###  Hybrid Semantic Retrieval
 By combining **BM25** (Term Frequency) with **FAISS** (Dense Vector Search), the system captures both exact keyword matches and high-level conceptual meaning. This dual-approach ensures that specific names, dates, and locations are retrieved as effectively as abstract concepts.
 
-### 🎯 Cross-Encoder Reranking
+###  Cross-Encoder Reranking
 Retrieved chunks are passed through a `Cross-Encoder/ms-marco-MiniLM-L-6-v2` reranker. This final filter scores the relationship between the query and each context block, ensuring only the most relevant top-k chunks reach the LLM, significantly improving the **Faithfulness** score.
 
-### 🧪 Automated Quality Gates (Ragas)
+### Automated Quality Gates (Ragas)
 The project includes a robust evaluation suite using the **Ragas** framework. Every update is benchmarked against a **Golden Dataset** to calculate:
 *   **Faithfulness**: Does the answer come solely from the context?
 *   **Answer Relevancy**: Does the answer actually address the user's intent?
